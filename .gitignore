@@ -1,0 +1,45 @@
+# Python & Backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+backend/venv/
+.pytest_cache/
+backend/.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Database & Runtime Storage
+*.db
+*.sqlite
+*.sqlite3
+backend/astra.db
+backend/storage/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Node & Next.js Frontend
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+frontend/tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Scratch, Debug & OS Artifacts
+scratch/
+chrome_snap.png
+*.log
+.DS_Store
+Thumbs.db
